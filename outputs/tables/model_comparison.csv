@@ -1,0 +1,3 @@
+Model,Parameters,R_squared,Adjusted_R_squared,RMSE,Discount_Coefficient
+Baseline,4,0.056127,0.055849,225.880354,-240.675587
+Multivariate,26,0.150587,0.148499,214.511426,-331.615595
